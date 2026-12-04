@@ -14,6 +14,14 @@
 [![X (Twitter) Badge](https://img.shields.io/badge/X-Profile-black?style=flat&logo=x)](https://x.com/AbdullahB467) <br>
 </div>
 
+## مشاريعي
+
+| المشروع | وين أعدّل؟ |
+| --- | --- |
+| [موقعي الشخصي](https://github.com/Abdailh17/abdullah-portfolio) | افتح `abdullah-portfolio` لتعديل تصميم الموقع ومحتواه. |
+| [وجبتي](https://wajbati-sa.vercel.app/) | مشروع الوصفات حسب مكونات المطبخ. تعديل التطبيق من مستودع وجبتي الخاص. |
+| [بروفايلي على GitHub](https://github.com/Abdailh17) | افتح `Abdailh17/Abdailh17` لتعديل النبذة والروابط اللي تظهر هنا. |
+
 <hr></hr>
 
 ![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
